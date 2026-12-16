@@ -4,5 +4,6 @@
 /themes/introduction
 /.vscode
 config.toml
-.firebaserc
-firebase.json
+.firebase/
+firebase-debug.log
+.hugo_build.lock
