@@ -1,0 +1,16 @@
+{
+  "hosting": {
+    "public": "site",
+    "cleanUrls": true,
+    "headers": [
+      {
+        "source": "**/*.@(css|js|svg|jpg|png|webp)",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+      },
+      {
+        "source": "**/*.html",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }]
+      }
+    ]
+  }
+}
